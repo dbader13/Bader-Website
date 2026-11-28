@@ -44,4 +44,4 @@ The lack of a compliance lead was surprising, said **David Bader**, professor of
 
 In a regulatory filing this year, Nvidia said that while it lacked a CCO, it relied on an “enterprise risk management” process “reviewed by the CEO” and other senior leaders. An internal audit team oversees the process, it said.
 
-https://www.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia
+https://www.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia?post-id=cmwtip0xz00003b6uo0l9ybme
