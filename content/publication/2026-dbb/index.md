@@ -4,7 +4,7 @@
 title: "Scaling Exact Substructure Extraction Beyond the Five-Vertex Graphlet Wall"
 authors: [dindoost-mohammad, "Bartosz Bryg", admin]
 date: 2026-09-01T10:27:03-04:00
-doi: ""
+doi: "10.1109/HPEC72120.2026.11802068"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: 2026-09-01T10:27:03-04:00

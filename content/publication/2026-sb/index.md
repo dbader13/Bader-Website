@@ -4,7 +4,7 @@
 title: "LOOM: A Team-of-Agents Architecture for High-Performance Graph Analytics Workflows with Arkouda and Arachne"
 authors: [saxena-asha, admin]
 date: 2026-09-01T10:27:03-04:00
-doi: ""
+doi: "10.1109/HPEC72120.2026.11802172"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: 2026-09-01T10:27:03-04:00
