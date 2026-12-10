@@ -67,6 +67,8 @@ slides: ""
 projects: []
 ---
 
+{{<youtube Nc63Xg6paNA>}}
+
 ## Brief Biography: ##
 
 **David A. Bader** is a Distinguished Professor, Associate Dean for Research, and founder of the Department of Data Science in the Ying Wu College of Computing and Director of the Institute for Data Science at New Jersey Institute of Technology. Prior to this, he served as founding Professor and Chair of the School of Computational Science and Engineering, College of Computing, at Georgia Institute of Technology. Bader is an elected Board Member of the Computing Research Association (CRA). He is a Fellow of the IEEE, ACM, AAAS, and SIAM; a recipient of the IEEE Sidney Fernbach Award; the 2022 Innovation Hall of Fame inductee of the University of Maryland’s A. James Clark School of Engineering; a 2025 inductee of the Mimms Museum of Technology and Art’s Hall of Fame; and the 2025 recipient of the Heatherington Award for Technological Innovation. The Computer History Museum recognizes Bader for developing the first Linux-based supercomputer which became the predominant architecture for all major supercomputers in the world. In 2025, HPCwire named Bader as one of its “35 Legends”. In 2026, Scientific Computing World named Bader as one of its 25 “high-performance computing thought leaders in scientific computing”.
